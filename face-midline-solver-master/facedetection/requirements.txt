@@ -1,0 +1,8 @@
+mediapipe
+opencv-python
+numpy
+
+
+pip install opencv-python
+$ python -m pip install mediapipe
+pip install customtkinter
